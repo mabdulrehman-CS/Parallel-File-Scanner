@@ -1,0 +1,4 @@
+# Invoice
+Amount: $10,000
+Note: Injected shellcode in memory – CVE-2023-12345 exploit.
+

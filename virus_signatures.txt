@@ -1,0 +1,86 @@
+# Common Malware Types/Families (Keywords)
+Trojan
+Worm
+Ransomware
+Spyware
+Adware
+Rootkit
+Backdoor
+Botnet
+Keylogger
+Downloader
+Dropper
+Exploit
+Malware
+Virus
+Petya
+WannaCry
+Ryuk
+LockBit
+Conti
+Emotet
+Zeus
+Trickbot
+Stuxnet
+Conficker
+Mirai
+Dharma
+Phobos
+GandCrab
+Sodinokibi
+REvil
+Qakbot
+Cridex
+Ursnif
+Gh0st
+NjRAT
+NanoCore
+DarkComet
+
+# Suspicious Patterns / Indicators (Can be used with Regular Expressions)
+CVE-\d{4}-\d+  # Common Vulnerabilities and Exposures (e.g., CVE-2023-12345)
+shellcode
+port\s*4444   # Common C2/backdoor port
+<script>.*</script>  # Embedded scripts (often malicious in unusual contexts)
+powershell\s+.*-EncodedCommand  # Suspicious PowerShell execution
+wscript\.shell  # Windows Script Host object for execution
+rundll32\.exe
+mshta\.exe
+regsvr32\.exe
+cmd\.exe\s+/c
+BITSAdmin
+Invoke-Expression
+CreateRemoteThread
+WriteProcessMemory
+LoadLibrary
+RegSetValueEx
+EncryptFile
+DeleteFile
+FormatPartition
+Hidden
+Temporary
+System
+infected
+exploit
+payload
+c2server
+command\s+and\s+control
+data\s+exfiltration
+privilege\s+escalation
+persistence
+obfuscated
+encrypted
+packed
+unpack
+beacon
+callback
+dll\s+injection
+process\s+hollowing
+memory\s+dump
+Mimikatz
+Pass-the-Hash
+EternalBlue
+DoublePulsar
+zero-day
+antivirus\s+kill
+disable\s+security

@@ -1,0 +1,3 @@
+This report contains embedded code:
+<script>alert('Hacked!')</script>
+The system was infected with Trojan.Win32.Generic and could not be cleaned.
