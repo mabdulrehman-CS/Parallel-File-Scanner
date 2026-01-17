@@ -1,14 +1,3 @@
-# cli_scanner.py - Command-Line Interface for Parallel File Scanner
-"""
-Command-line interface for the Parallel File Scanner.
-Use this script to run the scanner from the terminal.
-
-Usage:
-    python cli_scanner.py                    # Scan test_files directory
-    python cli_scanner.py <path>             # Scan specific directory/file
-    python cli_scanner.py <path> <workers>   # Scan with custom worker count
-"""
-
 import time
 import sys
 import os
@@ -91,7 +80,7 @@ def main(path="test_files", num_workers=4):
             clean_count += 1
             print(f"[✓ CLEAN] {os.path.basename(file_path)}")
     
-    # Display summary
+    # Display summary & Results
     print("-" * 70)
     print(f"\n[SUMMARY REPORT]")
     print(f"  Total Files Scanned: {total_files}")
